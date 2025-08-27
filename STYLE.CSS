@@ -1,0 +1,140 @@
+.logo img {
+  width: 175px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  font-family: "Segoe UI";
+  width: 100vw;
+  padding: 15px;
+  box-sizing: border-box;
+  padding-left: 70px;
+  padding-right: 80px;
+}
+.right,
+ul {
+  display: flex;
+  gap: 10px;
+}
+.right,
+ul,
+li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.right,
+ul,
+li,
+span {
+  padding: 0 5px;
+}
+.first {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 23px;
+  margin: 70px;
+  font-family: sans-serif;
+}
+.first span {
+  font-size: 50px;
+}
+section span img {
+  width: 95px;
+  margin: 0 15px;
+}
+.first p {
+  font-size: 25px;
+  width: 75vw;
+  text-align: center;
+}
+.button {
+  color: white;
+  background-color: #00b6d1;
+  padding: 14px 14px;
+  border-radius: 8px;
+  border: 2px solid;
+  font-weight: 700;
+  cursor: pointer;
+}
+.button {
+  padding: 20px;
+}
+.second {
+  max-width: 60vw;
+  margin: auto;
+}
+.download img {
+  padding: 0px 12px;
+  border-radius: 100%;
+}
+.second,
+spam {
+  font-size: 30px;
+  padding-bottom: 5px;
+}
+.small {
+  font-size: 12px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+}
+.item {
+  padding: 23px;
+  background: #f9f9f9;
+
+  border-radius: 12px;
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+.item-lang {
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 36px;
+}
+.btn {
+  border-radius: 5px;
+  width: 40vw;
+  height: 5vh;
+}
+.link {
+  display: flex;
+  gap: 15px;
+  width: 20vw;
+  height: 8vh;
+}
+.green {
+  background-color: #5cb85c;
+}
+.blue {
+  background-color: #00b6d1;
+}
+.grid {
+  margin-top: 40px;
+}
+.second {
+  margin-right: 350px;
+}
+.btn a {
+  text-decoration: none;
+  color: white;
+}
+
+@media screen and (max-width: 1145px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .item {
+    justify-content: center;
+    align-items: center;
+  }
+}
